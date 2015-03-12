@@ -50,7 +50,7 @@ Responsibilities:
 
  * SmartLocation UNIT-test suite
 
-# &&&&.com
+# Plarium.com
 
 Position: Senior JS developer.
 
@@ -63,4 +63,4 @@ Technologies:
 
 Responsibilities:
 
- * 
+ * Client application development, from architecture to deployment.
