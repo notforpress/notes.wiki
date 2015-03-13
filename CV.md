@@ -1,3 +1,16 @@
+# Summary
+
+I am Javascript developer with 6 years experience.
+
+I have 4 years experience of Node. I made a commercial project on Node + MongoDB + Knockout. (Knockout was chosen because neither Angular, nor React existed in the beginning of that project). The project is in production for 3 years.
+
+As a frontend developer I am fond of reactive programming with immutable data structures and typed interfaces. Some approach is given by **React** and **tcomb** libraries. In my Angular projects I also implement strictly-typed immutable data.
+
+I try to find best code solutions for everything i make, that is why you can watch me refactoring my code from time to time.
+
+At my free time I learn programming languages, such as Go or Haskell, create generative music, write poems.
+
+
 # Meta.ua
 
 Position: Middle JS developer
