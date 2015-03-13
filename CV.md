@@ -8,7 +8,7 @@ As a frontend developer I am fond of reactive programming with immutable data st
 
 I try to find best code solutions for everything i make, that is why you can watch me refactoring my code from time to time.
 
-At my free time I learn programming languages, such as Go or Haskell, create generative music, write poems.
+At my free time I learn programming languages, such as Go or Haskell, create generative music, write poetry.
 
 
 # Meta.ua
