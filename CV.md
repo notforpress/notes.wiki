@@ -34,8 +34,8 @@ Technologies:
 
  * Node.js
  * MongoDB
- * [Colibri](https://github.com/jsmarkus/colibri) REST server
- * [Backstage](https://github.com/jsmarkus/backstage)
+ * [Colibri](https://github.com/jsmarkus/colibri) REST server (my project)
+ * [Backstage](https://github.com/jsmarkus/backstage) (my project)
  * [SJCL](https://github.com/bitwiseshiftleft/sjcl)
  * Backbone
  * Knockout.js
