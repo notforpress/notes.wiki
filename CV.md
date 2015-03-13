@@ -108,7 +108,13 @@ Technologies:
 
 Responsibilities:
 
-The application is used to represent data in report tables and charts (like in Google Analytics).
+The application is used to represent data with report tables and charts (like Google Analytics).
 
-It has hierarchycal drilldown structure allowing to select detailed reports on different dimensions.
+Features:
+
+ - hierarchycal drilldown structure allowing to select detailed reports on different dimensions
+ - data filtering
+ - export to CSV
+ - HTML5 history navigation
+ - drag-and-drop controls
 
