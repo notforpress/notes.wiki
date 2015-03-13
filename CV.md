@@ -110,6 +110,8 @@ Responsibilities:
 
 The application is used to represent data with report tables and charts (like Google Analytics).
 
+It uses RESTful APIs for querying data from the ASP .NET server.
+
 Features:
 
  - hierarchycal drilldown structure allowing to select detailed reports on different dimensions
