@@ -118,3 +118,4 @@ Features:
  - HTML5 history navigation
  - drag-and-drop controls
 
+The client-side code is written in ES6 and built with **webpack** + **traceur**.
