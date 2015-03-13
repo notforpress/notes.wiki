@@ -94,7 +94,7 @@ Responsibilities:
 
  * SmartLocation UNIT-test suite
 
-# Plarium.com
+# ++++++.com
 
 Position: Senior JS developer.
 
@@ -108,4 +108,7 @@ Technologies:
 
 Responsibilities:
 
- * Client application development, from architecture to deployment.
+The application is used to represent data in report tables and charts (like in Google Analytics).
+
+It has hierarchycal drilldown structure allowing to select detailed reports on different dimensions.
+
